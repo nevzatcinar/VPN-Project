@@ -1,0 +1,10 @@
+# VPN private keys and client configuration exports
+*.conf
+*.conf-*
+*.png
+*.qr
+*.tar
+*.tar.gz
+*.zip
+.env
+
