@@ -1,0 +1,12 @@
+# Planlama envanteri. Docker Compose bu dosyayı otomatik olarak okumaz.
+locations:
+  - id: germany-01
+    country: Germany
+    display_name: Almanya
+    provider: null
+    region: null
+    endpoint: null # VPS genel IP adresi veya VPN alan adı
+    wireguard_udp_port: 51820
+    admin_access: ssh-tunnel
+    status: planned
+
